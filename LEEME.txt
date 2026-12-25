@@ -1,0 +1,18 @@
+# ALDA · Christmas Experience v14
+
+Página navideña independiente en un solo HTML. Incluye ilustraciones, las dos fotografías compartidas y el MP3 `Last Christmas` adjunto por el usuario, todos incrustados dentro del propio archivo.
+
+## Cómo abrir
+1. Extrae el ZIP.
+2. Abre `ALDA-Christmas-Experience-v14.html` con Chrome.
+3. La barra se anima hasta 100%.
+4. Al finalizar, la página intenta reproducir automáticamente la canción incluida.
+
+## Nota importante sobre el audio automático
+Chrome y otros navegadores pueden bloquear la reproducción automática con sonido hasta que la persona interactúe con la página. La página intenta reproducir la canción al completar la carga. Si el navegador la bloquea, el primer toque o clic en cualquier parte de la portada activa automáticamente la misma canción. No aparece ningún selector ni hay que escoger el MP3.
+
+## Contenido integrado
+- La canción MP3 enviada por el usuario.
+- Las dos fotografías enviadas por el usuario.
+- Ilustraciones y texturas de las cuatro escenas.
+- Navegación, luces del árbol y cupones interactivos.
